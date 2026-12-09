@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+third_party/
+runs/
+*.pt.big
+# keep only the small final checkpoint
+checkpoints/*
+!checkpoints/final.pt
+!checkpoints/.gitkeep
+
+# raw training logs (contain local machine paths)
+logs/
